@@ -67,13 +67,14 @@ Exec=/usr/local/libexec/toddlerbox-session
 Type=Application
 DesktopNames=Cage
 EOF
+install -D -m 0644 /source/assets/icons/toddlerbox/toddlerbox-512.png /usr/share/pixmaps/toddlerbox.png
 cat >/usr/share/applications/toddlerbox-child.desktop <<'EOF'
 [Desktop Entry]
 Name=Start ToddlerBox
 Comment=Save your parent work before switching to the child session
 Exec=pkexec /usr/local/sbin/toddlerbox-mode child
 Type=Application
-Icon=applications-games
+Icon=/usr/share/pixmaps/toddlerbox.png
 Categories=System;
 EOF
 cat >/usr/share/applications/toddlerbox-maintenance.desktop <<'EOF'
